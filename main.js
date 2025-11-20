@@ -4,7 +4,9 @@ const app = Vue.createApp({
             product: 'Socks',
             description: 'Those sock are so confrotable!',
             image: './assets/images/socks_green.jpg',
-            url: 'https://www.youtube.com/'
+            url: 'https://www.youtube.com/',
+            inventory: 10,
+            onSale: true
         }
     }
 })
